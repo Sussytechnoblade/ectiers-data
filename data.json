@@ -1,0 +1,33 @@
+{
+  "players": {
+    "SussyTech": {
+      "crystal": [{"tier": "ht1"}],
+      "sword": [{"tier": "lt2"}],
+      "axe": [{"tier": "ht3"}],
+      "uhc": [{"tier": "ht2"}]
+    },
+    "GamerX": {
+      "crystal": [{"tier": "lt1"}],
+      "sword": [{"tier": "ht2"}],
+      "diamond_pot": [{"tier": "ht3"}]
+    },
+    "NoobMaster": {
+      "axe": [{"tier": "lt5"}],
+      "smp": [{"tier": "lt4"}]
+    }
+  },
+  "users": {
+    "sussytech": {
+      "password": "Sussybaka1!2@3#4$",
+      "role": "owner"
+    },
+    "admin": {
+      "password": "$2b$10$PLACEHOLDER_HASH",
+      "role": "admin"
+    },
+    "user1": {
+      "password": "$2b$10$PLACEHOLDER_HASH",
+      "role": "user"
+    }
+  }
+}
